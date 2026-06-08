@@ -1,0 +1,56 @@
+/* *{
+    margin: 0;
+}
+.box{
+    height: 100vh;
+    display: flex;
+    /* gap: 10px; */
+    /* justify-content: center;
+    /* align-items: end; */
+    /* flex-wrap: wrap;  */
+    /* align-content: flex-start; */
+    
+
+/* .child1,.child2,.child3,.child4,.child5{
+    width: 150px;
+    height: 150px;
+}
+.child1{
+    background-color: cyan;
+    /* order: 4; */
+    /* flex-grow: 1; */
+    /* flex-basis: 300px; */
+    /* align-self: flex-end; */
+/* }
+.child2{ */
+    /* background-color: rgb(0, 255, 170);
+    /* order: 3; */
+/* } */
+/* .child3{
+    background-color: rgb(157, 255, 0); */
+    /* order: 1; */
+    /* flex-grow: 1; */
+/* } */
+/* .child4{
+    background-color: rgb(229, 255, 0);
+    /* order: 5; */
+    /* flex-grow: 2; */
+      /* align-self: center; */
+/* } */
+/* .child5{
+    background-color: rgb(255, 145, 0);
+    /* order: 2; */
+     /* flex-basis: 500px; */
+/* }  */ 
+*{
+    margin: 0;
+}
+.parent{
+    
+}
+ul{
+    list-style-type:none;
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1 1 200px;
+}

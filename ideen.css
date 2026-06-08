@@ -1,0 +1,388 @@
+*{
+    margin: 0;
+}
+header{
+    height: 10vh;
+    background-color: rgb(27, 26, 26);
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    gap: 25px;
+    align-items: center;
+}
+.logo{
+    display: flex;
+}
+.logo i{
+    color: blue;
+    font-size: 25px;
+}
+nav{
+    display: flex;
+    gap: 30px;
+    align-items: end;
+}
+header button{
+    width: 130px;
+    height: 45px;
+    border: none;
+    border-radius: 50px;
+}
+.h4{
+color: blue;
+}
+section{
+   background-color: rgb(10, 2, 19);
+    height: 90vh;
+    color: white;
+    display: flex;
+    /* gap: 20px; */
+}
+/* section a{
+    color: blue;
+    font-size: 25px;
+} */
+.left{
+    height: 100%;
+    width: 50%;
+    /* background-color: rebeccapurple; */
+    background-color: rgb(10, 2, 19);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.innerleft{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 25px;
+}
+.add{
+    display: flex;
+    gap: 30px;
+}
+aside{
+    
+   width: 50%;
+   height: 100%;
+    /* background-color: black; */
+    color: white;
+     height: 100%;
+    width: 50%;
+    background-color: rgb(10, 2, 19);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    
+}
+.innerright{
+    border-radius: 10px;
+    background-color: black;
+    width: 75%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+   
+}
+span{
+    color: red;
+}
+.row1{
+    display: flex;
+    gap: 45px;
+}
+.innerrow{
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+.innerrow3,.innerrow4{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+aside input,textarea{
+    background-color: black;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+aside button{
+    width: 150px;
+    height: 45px;
+    border-radius: 45px;
+    color: white;
+    background-color: blue;
+    border: none;
+}
+footer{
+    height: 65vh;
+    /* display: flex; */
+    padding-left: 100px;
+    padding-bottom: 10px;
+    /* border: 1px solid black; */
+}
+.footer1{
+    display: flex;
+    justify-content: space-between;
+    height: 30vh;
+}
+.part1,.sec1,.sec3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer2{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+@media(max-width:1500px){
+    header{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    nav{
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media(max-width:1349px){
+   section{
+        display: flex;
+       flex-direction: column;
+       /* justify-content: center;
+       height: auto; */
+       text-align: center;
+       justify-content: center;
+       align-items: center;
+    }
+   .add{
+        display: flex;
+        flex-direction: column;
+    }
+     .footer1{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+    }
+    .footer2{
+         display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        
+    }
+    .beat{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 5px;
+    }
+    .last,.black{
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+    .blo1{
+        margin-top: 100px;
+    }
+    
+    
+}
+
+/* .blog{
+    display: flex;
+    padding-left: 10px;
+    padding-inline: 25px;
+} */
+/* .sec{
+    display: flex;
+    gap: 50px;
+    justify-content: space-around;
+
+    width: 100%;
+    height: 167px;
+    text-align: center;
+    padding-top: 15px;
+    
+} */
+/* .sec1,.sec2,.sec3{
+    display: flex;
+    flex-direction: column;
+    gap: 15px; */
+    /* border: 1px solid black;
+    width: 300px;
+    height: 180px; */
+/* } */
+/* .blog{
+    height: 120px;
+   
+    display: flex;
+    gap: 50px;
+    justify-content: space-around;
+} */
+/* .blo1,.blo2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.i{
+    display: flex;
+    gap: 5px;
+}
+.blo3{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+} */
+/* .he{
+    display: flex;
+    gap: 20px;
+}
+   .i,.log{
+    display: flex;
+   }
+   .last{
+    padding-top: 10px;
+   } */
+.black{
+    background-color: black;
+    color: white;
+    border: none;
+    width: 250px;
+    height: 45px;
+    position: relative;
+    left: 1200px;
+
+}
+
+    /* @media(max-width:969px){
+    aside{
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 350px;
+        height: auto;
+    }
+    .row1{
+        flex-direction: column;
+    }
+}
+@media(max-width:850px){
+   
+    /* .logo{
+        font-size: 50px;
+    }  */
+    /* header{
+        height: auto;
+        flex-direction: column;
+        
+    } */
+
+    /* @media(max-width:799px){
+    nav{
+        flex-direction: column;
+        /* flex-direction: column; */
+    /* }
+    section{
+        flex-direction: column;
+        height: auto;
+    }
+    .add{
+        flex-direction: column;
+    }
+}
+@media(max-width:630px){
+    .sec {
+        flex-direction: column;
+        height: auto;
+    }
+   .sec1 i{
+    padding-left: 220px;
+   }
+   .log{
+    padding-left: 210px;
+   }
+   .blog{
+    flex-direction: column;
+    text-align: center;
+   } */
+   /* .he{
+    flex-direction: column;
+   }
+   .i{
+    padding-left: 200px;
+   }
+   .last{
+    margin-top: 500px;
+   } */ 
+/* }
+@media(max-width:540px){
+    .black{
+    position: relative;
+    left: 0;
+    top: 25px;
+   }
+} */
+
+
+    /* .add{
+        display:flex;
+        flex-direction: column;
+    }
+    section{
+        height: 55vh;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    } */
+    /* aside{
+        position: relative;
+        left: 0;
+        top: 5px;
+        height: 300px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+
+    } */
+    /* .sec{
+        display: flex;
+        flex-direction: column;
+        height: 40vh;
+    } */
+    /* .blog{
+        display: flex;
+        flex-direction: column;
+        height: 40vh;
+        text-align: center;
+    } */
+    /* .he{
+        position: relative;
+        left: 200px;
+    } */ 
